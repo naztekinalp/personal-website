@@ -9,28 +9,6 @@ import { useState } from "react";
 import Unicorn from "../unicorn/unicorn";
 import Tooltip from "../tooltip/tooltip";
 
-const tools = [
-  "Claude Code",
-  "AI Agents",
-  "Playwright",
-  "Appium",
-  "TypeScript",
-  "Cucumber",
-  "Jenkins",
-  "Jira",
-];
-
-const certs = [
-  "ISTQB CTFL",
-  "ISTQB CTFL-AT",
-  "PSM I",
-  "PSM II",
-  "PSPO I",
-  "PAL I",
-  "PSM-AI",
-  "Salesforce AI Associate",
-];
-
 const Hero = () => {
   const [isCopied, setIsCopied] = useState<boolean>(false);
 
@@ -55,30 +33,8 @@ const Hero = () => {
       <p className={style.hero__subtitle}>
         QA Lead | Project Manager | AI-Native Quality 🦄
         <br />
-        Computer Engineer focused on Quality Engineering, Test Automation, and AI-native Development. Currently working as a QA Lead and Project Manager, driving end-to-end delivery and release management.
+        Building quality systems and AI-assisted testing for web & mobile products.
       </p>
-
-      <div className={style.hero__section}>
-        <div className={style.hero__label}>Tools</div>
-        <div className={style.hero__tags}>
-          {tools.map((item) => (
-            <span key={item} className={style.hero__tag}>
-              {item}
-            </span>
-          ))}
-        </div>
-      </div>
-
-      <div className={style.hero__section}>
-        <div className={style.hero__label}>Certifications</div>
-        <div className={style.hero__tags}>
-          {certs.map((item) => (
-            <span key={item} className={style.hero__tag}>
-              {item}
-            </span>
-          ))}
-        </div>
-      </div>
 
       <div className={style.hero__links}>
         <Link
