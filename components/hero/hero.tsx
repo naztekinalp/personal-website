@@ -31,9 +31,9 @@ const Hero = () => {
       <h1 className={style.hero__title}>Hey, I'm Naz 👋 </h1>
 
       <p className={style.hero__subtitle}>
-        QA Lead | Project Manager | AI-Native Quality & Development 🦄
+        QA Lead | Project Manager | AI-Native Quality 🦄
         <br />
-        Computer Engineer focused on modern quality engineering, test automation, and AI-assisted development. Leading a QA team and pursuing a Master's in Engineering Management. Let’s connect! ✨
+        Let’s connect! ✨
       </p>
 
       <div className={style.hero__links}>
