@@ -209,19 +209,19 @@ $yellow-star: #f8e545;
   display: flex;
   flex-direction: column;
   align-items: center;
-  transform: scale(0.38);
+  transform: scale(0.38) translateX(-3%);
   transform-origin: center center;
 
   @media (min-width: 480px) {
-    transform: scale(0.46);
+    transform: scale(0.46) translateX(-4%);
   }
 
   @media (min-width: 768px) {
-    transform: scale(0.58);
+    transform: scale(0.58) translateX(-5%);
   }
 
   @media (min-width: 1024px) {
-    transform: scale(0.68);
+    transform: scale(0.68) translateX(-6%);
   }
 
   .header {
