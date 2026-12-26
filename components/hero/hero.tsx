@@ -9,15 +9,6 @@ import { useState } from "react";
 import Unicorn from "../unicorn/unicorn";
 import Tooltip from "../tooltip/tooltip";
 
-const skills = [
-  "AI-Native QA",
-  "Test Automation",
-  "QA Leadership",
-  "Playwright",
-  "Release Management",
-  "Quality Strategy",
-];
-
 const Hero = () => {
   const [isCopied, setIsCopied] = useState<boolean>(false);
 
@@ -37,21 +28,13 @@ const Hero = () => {
   return (
     <div className={style.hero__container}>
       <Unicorn />
-      <h1 className={style.hero__title}>Hey, I'm Naz 👋</h1>
+      <h1 className={style.hero__title}>Hey, I'm Naz 👋 </h1>
 
       <p className={style.hero__subtitle}>
-        QA Lead & Project Manager · AI-Native Quality 🦄
+        QA Lead | Project Manager | AI-Native Quality 🦄
         <br />
-        Building quality systems and AI-assisted testing for complex web & mobile products.
+        Let’s connect! ✨
       </p>
-
-      <div className={style.hero__skills}>
-        {skills.map((skill) => (
-          <span key={skill} className={style.hero__skill}>
-            {skill}
-          </span>
-        ))}
-      </div>
 
       <div className={style.hero__links}>
         <Link
