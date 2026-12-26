@@ -1,22 +1,15 @@
-
-
 @import "styles/utils";
 
 $blue-bg: #00518a;
 $horn: #ffddab;
 $horn-line: #f4c598;
-
 $pink-light: #ffaeb0;
 $pink-dark: #ff545a;
-
 $purple-eye: #502e75;
-
 $white-face: #eeeeee;
 $white-face-shadow: #e1e1e1;
-
 $grey-leg: #cdd1d2;
 $red-hoof: #ff5654;
-
 $r-red: #ff2220;
 $r-orange: #ffae00;
 $r-yellow: #ffe100;
@@ -24,183 +17,35 @@ $r-green: #85c900;
 $r-blue: #00b0ff;
 $r-purple: #8139df;
 $r-pink: #ff40e1;
-
 $white-cloud: #fff;
 $yellow-star: #f8e545;
 
-@keyframes leg1 {
-  to {
-    transform: rotate(50deg);
-  }
-}
-
-@keyframes leg2 {
-  to {
-    transform: rotate(80deg);
-  }
-}
-
-@keyframes leg3 {
-  to {
-    transform: rotate(70deg);
-  }
-}
-
-@keyframes leg4 {
-  to {
-    transform: rotate(20deg);
-  }
-}
-
-@keyframes hair {
-  14% {
-    box-shadow:
-      -15px 18px $r-yellow,
-      -15px 36px $r-green,
-      -12px 54px $r-blue,
-      -15px 72px $r-purple,
-      -8px 90px $r-pink,
-      -15px 108px $r-red,
-      -6px 126px $r-orange,
-      -15px 144px $r-yellow,
-      -8px 162px $r-green,
-      -8px 180px $r-blue;
-  }
-
-  28% {
-    box-shadow:
-      -15px 18px $r-green,
-      -15px 36px $r-blue,
-      -12px 54px $r-purple,
-      -15px 72px $r-pink,
-      -8px 90px $r-red,
-      -15px 108px $r-orange,
-      -6px 126px $r-yellow,
-      -15px 144px $r-green,
-      -8px 162px $r-blue,
-      -8px 180px $r-purple;
-  }
-
-  42% {
-    box-shadow:
-      -15px 18px $r-blue,
-      -15px 36px $r-purple,
-      -12px 54px $r-pink,
-      -15px 72px $r-red,
-      -8px 90px $r-orange,
-      -15px 108px $r-yellow,
-      -6px 126px $r-green,
-      -15px 144px $r-blue,
-      -8px 162px $r-purple,
-      -8px 180px $r-pink;
-  }
-
-  56% {
-    box-shadow:
-      -15px 18px $r-purple,
-      -15px 36px $r-pink,
-      -12px 54px $r-red,
-      -15px 72px $r-orange,
-      -8px 90px $r-yellow,
-      -15px 108px $r-green,
-      -6px 126px $r-blue,
-      -15px 144px $r-purple,
-      -8px 162px $r-pink,
-      -8px 180px $r-red;
-  }
-
-  70% {
-    box-shadow:
-      -15px 18px $r-pink,
-      -15px 36px $r-red,
-      -12px 54px $r-orange,
-      -15px 72px $r-yellow,
-      -8px 90px $r-green,
-      -15px 108px $r-blue,
-      -6px 126px $r-purple,
-      -15px 144px $r-pink,
-      -8px 162px $r-red,
-      -8px 180px $r-orange;
-  }
-
-  85% {
-    box-shadow:
-      -15px 18px $r-red,
-      -15px 36px $r-orange,
-      -12px 54px $r-yellow,
-      -15px 72px $r-green,
-      -8px 90px $r-blue,
-      -15px 108px $r-purple,
-      -6px 126px $r-pink,
-      -15px 144px $r-red,
-      -8px 162px $r-orange,
-      -8px 180px $r-yellow;
-  }
-
-  100% {
-    box-shadow:
-      -15px 18px $r-orange,
-      -15px 36px $r-yellow,
-      -12px 54px $r-green,
-      -15px 72px $r-blue,
-      -8px 90px $r-purple,
-      -15px 108px $r-pink,
-      -6px 126px $r-red,
-      -15px 144px $r-orange,
-      -8px 162px $r-yellow,
-      -8px 180px $r-green;
-  }
-}
-
-@keyframes tail {
-  20% {
-    background: $r-orange;
-    box-shadow:
-      0 18px $r-yellow,
-      60px 36px $r-green,
-      0 54px $r-blue,
-      -20px 72px $r-red;
-  }
-
-  40% {
-    background: $r-yellow;
-    box-shadow:
-      0 18px $r-green,
-      60px 36px $r-blue,
-      0 54px $r-red,
-      -20px 72px $r-orange;
-  }
-
-  60% {
-    background: $r-green;
-    box-shadow:
-      0 18px $r-blue,
-      60px 36px $r-red,
-      0 54px $r-orange,
-      -20px 72px $r-yellow;
-  }
-
-  80% {
-    background: $r-blue;
-    box-shadow:
-      0 18px $r-red,
-      60px 36px $r-orange,
-      0 54px $r-yellow,
-      -20px 72px $r-green;
-  }
-}
-
 .unicorn_container {
-  width: 100%;
+  width: 160px;
+  height: 110px;
   display: flex;
+  align-items: center;
   justify-content: center;
+  margin: 0.5rem 0 0;
 
-  @media (max-width: 640px) {
-    transform: scale(0.45);
-    margin: 0.5rem 0 -1rem;
+  @media (min-width: 768px) {
+    width: 220px;
+    height: 150px;
+    margin-top: 0;
   }
 }
 
+.unicorn {
+  
+  transform-origin: center;
+  margin: 0;
+
+  @media (min-width: 768px) {
+    transform: scale(0.75);
+  }
+}
+
+/* Keep original unicorn drawing styles below - copy from git if needed */
 .unicorn {
   margin-top: 20px;
   display: flex;
