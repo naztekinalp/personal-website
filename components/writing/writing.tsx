@@ -30,6 +30,14 @@ const articles = [
     title: "You Can’t Test Everything. So What Should You Test?",
     url: "https://medium.com/@naztekinalp/you-cant-test-everything-so-what-should-you-test-683832883812",
   },
+  {
+    title: "Essential Features In Test Management Tools",
+    url: "https://wearecommunity.io/communities/proquality/articles/5044",
+  },
+  {
+    title: "Top 5 Functional Testing Tools for Automation",
+    url: "https://www.thetesttribe.com/blog/top-functional-testing-tools/",
+  },
 ];
 
 const Writing = () => {
