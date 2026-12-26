@@ -161,3 +161,17 @@
     }
   }
 }
+
+
+.hero__connect {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0.4rem 0 0.2rem;
+  text-align: center;
+  letter-spacing: 0.3px;
+
+  @media (min-width: 768px) {
+    font-size: 15px;
+    margin-top: 0.6rem;
+  }
+}

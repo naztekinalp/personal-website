@@ -78,6 +78,8 @@ const Hero = () => {
         </div>
       </div>
 
+      <p className={style.hero__connect}>Let's connect ✨</p>
+
       <div className={style.hero__links}>
         <Link href="https://github.com/naztekinalp" target="_blank" rel="noreferrer noopener" title="GitHub">
           <Image src={GitHubIcon} alt="GitHub" />
