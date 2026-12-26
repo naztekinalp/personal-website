@@ -190,12 +190,16 @@ $yellow-star: #f8e545;
 
 .unicorn_container {
   @media (max-width: 768px) {
-    transform: scale(0.3);
-    margin: -100px 0 -110px;
+    transform: scale(0.28);
+    margin: -140px 0 -150px;
+    height: 80px;
+    overflow: hidden;
   }
   @media (max-width: 480px) {
-    transform: scale(0.22);
-    margin: -120px 0 -130px;
+    transform: scale(0.2);
+    margin: -160px 0 -170px;
+    height: 60px;
+    overflow: hidden;
   }
   width: 100%;
 }
