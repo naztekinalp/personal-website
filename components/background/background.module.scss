@@ -322,8 +322,12 @@
 @media (max-width: 640px) {
   .stars .star,
   .planets .planet {
-    opacity: 0.25;
+    opacity: 0.15;
   }
+  .clouds {
+    display: none;
+  }
+}
   .clouds {
     opacity: 0.3;
   }
