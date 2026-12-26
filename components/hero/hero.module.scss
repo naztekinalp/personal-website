@@ -15,7 +15,10 @@
     padding: 2rem 1.25rem 2.5rem;
   }
 
-  & > *:not(:last-child) {
+  & > *:not(:last-child) { > *:not(:last-child) {
+    @media (max-width: 640px) {
+      margin-bottom: 0.65rem;
+    }
     margin-bottom: 1rem;
   }
 }
@@ -47,6 +50,10 @@
   text-align: center;
   justify-content: center;
   max-width: 680px;
+
+  @media (max-width: 480px) {
+    max-width: 95%;
+  }
 
   @media (max-width: 768px) {
     font-size: 16px;
