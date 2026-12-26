@@ -2,11 +2,9 @@ import Link from "next/link";
 import Image from "next/image";
 import style from "./hero.module.scss";
 import GitHubIcon from "../../assets/icons/github.svg";
-import DribbbleIcon from "../../assets/icons/dribbble.svg";
 import MailIcon from "../../assets/icons/mail.svg";
 import MediumIcon from "../../assets/icons/medium.svg";
 import LinkedInIcon from "../../assets/icons/linkedin.svg";
-import ResumeIcon from "../../assets/icons/resume.svg";
 import { useState } from "react";
 import Unicorn from "../unicorn/unicorn";
 import Tooltip from "../tooltip/tooltip";
@@ -30,11 +28,12 @@ const Hero = () => {
   return (
     <div className={style.hero__container}>
       <Unicorn />
-      <h1 className={style.hero__title}>Hey, I'm Naz 🎀 </h1>
+      <h1 className={style.hero__title}>Hey, I'm Naz 👋 </h1>
 
       <p className={style.hero__subtitle}>
-        Senior Software QA Engineer with a passion to tech 👩🏼‍💻
-        Let’s connect! ✨
+        QA Lead | Project Manager | AI-Native Quality & Development 🦄
+        <br />
+        Computer Engineer focused on modern quality engineering, test automation, and AI-assisted development. Leading a QA team and pursuing a Master's in Engineering Management. Let’s connect! ✨
       </p>
 
       <div className={style.hero__links}>
