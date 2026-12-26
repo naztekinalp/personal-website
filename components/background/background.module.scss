@@ -332,3 +332,10 @@
     opacity: 0.3;
   }
 }
+
+
+@media (max-width: 768px) {
+  .unicorn_component_container {
+    display: none !important;
+  }
+}
