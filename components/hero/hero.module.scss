@@ -60,7 +60,8 @@
   }
 
   @media (max-width: 480px) {
-    font-size: 15px;
+    font-size: 13.5px;
+    line-height: 1.35;
   }
 }
 
@@ -98,8 +99,8 @@
   letter-spacing: 0.1px;
 
   @media (max-width: 480px) {
-    font-size: 11.5px;
-    padding: 0.25rem 0.6rem;
+    font-size: 11px;
+    padding: 0.2rem 0.5rem;
   }
 }
 
