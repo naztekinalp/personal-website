@@ -1,13 +1,4 @@
-.unicorn_container {
-  width: 100%;
-  display: flex;
-  justify-content: center;
 
-  @media (max-width: 640px) {
-    transform: scale(0.45);
-    margin: 0.5rem 0 -1rem;
-  }
-}
 
 @import "styles/utils";
 
@@ -196,6 +187,17 @@ $yellow-star: #f8e545;
       60px 36px $r-orange,
       0 54px $r-yellow,
       -20px 72px $r-green;
+  }
+}
+
+.unicorn_container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+
+  @media (max-width: 640px) {
+    transform: scale(0.45);
+    margin: 0.5rem 0 -1rem;
   }
 }
 
