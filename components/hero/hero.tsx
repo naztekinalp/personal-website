@@ -33,16 +33,11 @@ const Hero = () => {
       <p className={style.hero__subtitle}>
         QA Lead | Project Manager | AI-Native Quality 🦄
         <br />
-        Building quality systems and AI-assisted testing for web & mobile products.
+        Building quality systems and AI-assisted testing.
       </p>
 
       <div className={style.hero__links}>
-        <Link
-          href="https://github.com/naztekinalp"
-          target="_blank"
-          rel="noreferrer noopener"
-          title="GitHub"
-        >
+        <Link href="https://github.com/naztekinalp" target="_blank" rel="noreferrer noopener" title="GitHub">
           <Image src={GitHubIcon} alt="GitHub" />
         </Link>
         <Tooltip content={tooltipContent}>
@@ -59,20 +54,10 @@ const Hero = () => {
             }}
           />
         </Tooltip>
-        <Link
-          href="https://medium.com/@naztekinalp"
-          target="_blank"
-          rel="noreferrer noopener"
-          title="Medium"
-        >
+        <Link href="https://medium.com/@naztekinalp" target="_blank" rel="noreferrer noopener" title="Medium">
           <Image src={MediumIcon} alt="Medium" />
         </Link>
-        <Link
-          href="https://www.linkedin.com/in/naztekinalp"
-          target="_blank"
-          rel="noreferrer noopener"
-          title="LinkedIn"
-        >
+        <Link href="https://www.linkedin.com/in/naztekinalp" target="_blank" rel="noreferrer noopener" title="LinkedIn">
           <Image src={LinkedInIcon} alt="LinkedIn" />
         </Link>
       </div>
