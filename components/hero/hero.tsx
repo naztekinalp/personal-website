@@ -27,6 +27,8 @@ const certs = [
   "PSM II",
   "PSPO I",
   "PAL I",
+  "PSPBM",
+  "PPDV",
   "PSM-AI",
   "Salesforce AI Associate",
 ];
