@@ -8,7 +8,11 @@
   background: #000000;
 
   @media (max-width: 1024px) {
-    padding: 3rem;
+    padding: 2.5rem 2rem 3rem;
+  }
+
+  @media (max-width: 640px) {
+    padding: 2rem 1.25rem 2.5rem;
   }
 
   & > *:not(:last-child) {
@@ -19,21 +23,40 @@
 .hero__title {
   font-variation-settings: "wght" 700;
   font-size: 36px;
-  line-height: 24px;
+  line-height: 1.2;
   color: #ffffff;
   margin-top: 0;
   text-align: center;
   justify-content: center;
+
+  @media (max-width: 768px) {
+    font-size: 28px;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 24px;
+  }
 }
 
 .hero__subtitle {
   font-variation-settings: "wght" 500;
   font-size: 24px;
-  line-height: 29px;
+  line-height: 1.4;
   color: #ffffff;
   margin-top: 0;
   text-align: center;
   justify-content: center;
+  max-width: 92%;
+
+  @media (max-width: 768px) {
+    font-size: 18px;
+    line-height: 1.35;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 16px;
+    line-height: 1.4;
+  }
 }
 
 .hero__links {
@@ -43,6 +66,10 @@
   padding: 0.5rem;
   flex-wrap: wrap;
   gap: 1rem;
+
+  @media (max-width: 480px) {
+    gap: 0.75rem;
+  }
 }
 
 .hero__tooltip_content {
