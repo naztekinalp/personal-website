@@ -21,28 +21,27 @@ $white-cloud: #fff;
 $yellow-star: #f8e545;
 
 .unicorn_container {
-  width: 130px;
-  height: 90px;
+  width: 160px;
+  height: 120px;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0.25rem 0 0.5rem;
-  overflow: hidden;
+  margin: 0.5rem 0 0.75rem;
 
   @media (min-width: 768px) {
-    width: 200px;
-    height: 140px;
+    width: 240px;
+    height: 170px;
     margin-bottom: 1rem;
   }
 }
 
 .unicorn {
-  transform: scale(0.42);
+  transform: scale(0.5);
   transform-origin: center center;
   margin: 0;
 
   @media (min-width: 768px) {
-    transform: scale(0.65);
+    transform: scale(0.72);
   }
 }
 
