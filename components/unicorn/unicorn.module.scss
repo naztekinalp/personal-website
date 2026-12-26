@@ -208,6 +208,18 @@ $yellow-star: #f8e545;
   align-items: center;
   transform: scale(0.5);
 
+  @media (max-width: 640px) {
+    transform: scale(0.35);
+    margin-left: -90px;
+    margin-top: 20px;
+  }
+
+  @media (max-width: 480px) {
+    transform: scale(0.28);
+    margin-left: -70px;
+    margin-top: 10px;
+  }
+
   .header {
     display: flex;
     flex-direction: column;
