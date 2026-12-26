@@ -317,3 +317,14 @@
   }
 }
 
+
+
+@media (max-width: 640px) {
+  .stars .star,
+  .planets .planet {
+    opacity: 0.25;
+  }
+  .clouds {
+    opacity: 0.3;
+  }
+}

@@ -189,15 +189,17 @@ $yellow-star: #f8e545;
 }
 
 .unicorn_container {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-
-  @media (max-width: 768px) {
-    height: 100px;
-    overflow: hidden;
-    margin-bottom: -20px;
+  @media (max-width: 640px) {
+    position: absolute;
+    top: 70px;
+    left: 50%;
+    transform: translateX(-50%) scale(0.22);
+    z-index: 1;
+    margin: 0;
+    width: auto;
   }
+  width: 100%;
+}
 
   @media (max-width: 480px) {
     height: 80px;
