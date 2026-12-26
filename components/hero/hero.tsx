@@ -55,9 +55,9 @@ const Hero = () => {
       <h1 className={style.hero__title}>Hey, I'm Naz 👋</h1>
 
       <p className={style.hero__subtitle}>
-        QA Lead & Project Manager focused on AI-native quality engineering and end-to-end delivery.
+        QA Lead & Project Manager building AI-native quality systems.
         <br />
-        Building reliable systems with AI-assisted testing and clear release signals.
+        Focused on reliable delivery with AI-assisted testing.
       </p>
 
       <div className={style.hero__section}>
