@@ -130,7 +130,7 @@ $yellow-star: #f8e545;
       -8px 90px $r-blue,
       -15px 108px $r-purple,
       -6px 126px $r-pink,
-      -15px 144px$r-red,
+      -15px 144px $r-red,
       -8px 162px $r-orange,
       -8px 180px $r-yellow;
   }
@@ -189,35 +189,44 @@ $yellow-star: #f8e545;
 }
 
 .unicorn_container {
-  @media (max-width: 768px) {
-    transform: scale(0.28);
-    margin: -25px 0 -35px;
-  }
-  @media (max-width: 480px) {
-    transform: scale(0.28);
-    margin: -60px 0 -70px;
-  }
   width: 100%;
+  display: flex;
+  justify-content: center;
+
+  @media (max-width: 768px) {
+    transform: scale(0.3);
+    margin: -20px 0 -30px;
+  }
+
+  @media (max-width: 480px) {
+    transform: scale(0.26);
+    margin: -50px 0 -60px;
+  }
 }
 
 .unicorn {
-  margin-top: 50px;
+  margin-top: 40px;
   margin-left: -130px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  transform: scale(0.5);
+  transform: scale(0.55);
+
+  @media (min-width: 1400px) {
+    transform: scale(0.6);
+    margin-left: -140px;
+  }
 
   @media (max-width: 640px) {
-    transform: scale(0.35);
-    margin-left: -90px;
-    margin-top: 20px;
+    transform: scale(0.38);
+    margin-left: -95px;
+    margin-top: 15px;
   }
 
   @media (max-width: 480px) {
-    transform: scale(0.28);
-    margin-left: -70px;
-    margin-top: 10px;
+    transform: scale(0.3);
+    margin-left: -75px;
+    margin-top: 5px;
   }
 
   .header {
@@ -227,7 +236,6 @@ $yellow-star: #f8e545;
   }
 
   .horn {
-    position: relative;
     position: relative;
     overflow: hidden;
     width: 40px;
@@ -376,6 +384,7 @@ $yellow-star: #f8e545;
     margin-left: -10px;
     margin-top: -95px;
   }
+
   .body {
     display: flex;
   }
