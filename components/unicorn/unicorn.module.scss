@@ -24,12 +24,12 @@ $yellow-star: #f8e545;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0.5rem 0 1rem;
+  margin: 0.5rem 0 2rem;
   width: 100%;
 }
 
 .unicorn {
-  transform: scale(0.45);
+  transform: scale(0.42);
   transform-origin: center top;
   margin: 0;
   display: flex;
@@ -37,7 +37,7 @@ $yellow-star: #f8e545;
   align-items: center;
 
   @media (min-width: 768px) {
-    transform: scale(0.65);
+    transform: scale(0.58);
   }
 }
 
