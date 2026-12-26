@@ -193,9 +193,13 @@ $yellow-star: #f8e545;
   display: flex;
   justify-content: center;
   align-items: center;
-  margin: 0.75rem 0 0.75rem;
+  margin: 0;
+  transform: scale(0.55);
+  margin-top: -10px;
+  margin-bottom: -20px;
 
   @media (min-width: 768px) {
+    transform: none;
     margin: 1.5rem 0 1rem;
   }
 }
