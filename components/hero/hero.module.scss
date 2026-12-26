@@ -14,11 +14,12 @@
   }
 
   @media (max-width: 640px) {
-    padding: 1rem 0.75rem 0.5rem;
+    padding: 0.5rem 0.75rem 0.75rem;
     justify-content: flex-start;
     min-height: 100dvh;
     max-height: 100dvh;
     overflow: hidden;
+    gap: 0.15rem;
   }
 
   & > *:not(:last-child) {

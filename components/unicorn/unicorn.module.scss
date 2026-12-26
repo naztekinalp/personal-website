@@ -1,3 +1,14 @@
+.unicorn_container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+
+  @media (max-width: 640px) {
+    transform: scale(0.45);
+    margin: 0.5rem 0 -1rem;
+  }
+}
+
 @import "styles/utils";
 
 $blue-bg: #00518a;
@@ -186,25 +197,6 @@ $yellow-star: #f8e545;
       0 54px $r-yellow,
       -20px 72px $r-green;
   }
-}
-
-.unicorn_container {
-  @media (max-width: 640px) {
-    position: absolute;
-    top: 48px;
-    left: 50%;
-    transform: translateX(-50%) scale(0.16);
-    z-index: 1;
-    margin: 0;
-    pointer-events: none;
-  }
-  width: 100%;
-}
-  @media (max-width: 480px) {
-    transform: scale(0.38);
-    margin: -10px 0 -20px;
-  }
-  width: 100%;
 }
 
 .unicorn {
