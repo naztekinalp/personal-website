@@ -193,10 +193,10 @@ $yellow-star: #f8e545;
   display: flex;
   justify-content: center;
   align-items: center;
-  margin: 0 0 0.1rem;
+  margin: 0 0 -0.5rem;
 
   @media (min-width: 480px) {
-    margin: 0.75rem 0 1rem;
+    margin: 0 0 -0.25rem;
   }
 
   @media (min-width: 768px) {
@@ -209,11 +209,11 @@ $yellow-star: #f8e545;
   display: flex;
   flex-direction: column;
   align-items: center;
-  transform: scale(0.38) translateX(-3%);
+  transform: scale(0.36);
   transform-origin: center center;
 
   @media (min-width: 480px) {
-    transform: scale(0.46) translateX(-4%);
+    transform: scale(0.42);
   }
 
   @media (min-width: 768px) {
