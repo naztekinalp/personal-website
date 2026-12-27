@@ -81,9 +81,11 @@ const Hero = () => {
       <p className={style.hero__connect}>Let's connect ✨</p>
 
       <div className={style.hero__links}>
-        <Link href="https://github.com/naztekinalp" target="_blank" rel="noreferrer noopener" title="GitHub">
-          <Image src={GitHubIcon} alt="GitHub" />
-        </Link>
+        <Tooltip content={<div>GitHub</div>}>
+          <Link href="https://github.com/naztekinalp" target="_blank" rel="noreferrer noopener" title="GitHub">
+            <Image src={GitHubIcon} alt="GitHub" />
+          </Link>
+        </Tooltip>
         <Tooltip content={tooltipContent}>
           <Image
             style={{ cursor: "pointer" }}
@@ -98,12 +100,16 @@ const Hero = () => {
             }}
           />
         </Tooltip>
-        <Link href="https://medium.com/@naztekinalp" target="_blank" rel="noreferrer noopener" title="Medium">
-          <Image src={MediumIcon} alt="Medium" />
-        </Link>
-        <Link href="https://www.linkedin.com/in/naztekinalp" target="_blank" rel="noreferrer noopener" title="LinkedIn">
-          <Image src={LinkedInIcon} alt="LinkedIn" />
-        </Link>
+        <Tooltip content={<div>Medium</div>}>
+          <Link href="https://medium.com/@naztekinalp" target="_blank" rel="noreferrer noopener" title="Medium">
+            <Image src={MediumIcon} alt="Medium" />
+          </Link>
+        </Tooltip>
+        <Tooltip content={<div>LinkedIn</div>}>
+          <Link href="https://www.linkedin.com/in/naztekinalp" target="_blank" rel="noreferrer noopener" title="LinkedIn">
+            <Image src={LinkedInIcon} alt="LinkedIn" />
+          </Link>
+        </Tooltip>
       </div>
     </div>
   );
