@@ -317,3 +317,13 @@
   }
 }
 
+
+
+@media (max-width: 640px) {
+  .clouds {
+    display: none !important;
+  }
+  .stars {
+    opacity: 0.3;
+  }
+}
